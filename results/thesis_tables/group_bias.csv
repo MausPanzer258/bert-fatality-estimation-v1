@@ -1,0 +1,11 @@
+Exp.,Model,Setting,"Low (n=2,000)",Medium (n=954),High (n=546)
+01,TF-IDF + Ridge,No-note,+1.7243,-1.3915,-26.5925
+02,TF-IDF + Ridge,Notes,+0.5324,-0.6217,-13.1352
+03,TF-IDF + RF,No-note,+1.0586,-0.4851,-13.9975
+04,TF-IDF + RF,Notes,+0.4431,-0.5238,-10.8152
+05,Fine-tuned BERT + MLP,No-note,+1.4746,-1.3749,-22.9051
+06,Fine-tuned BERT + MLP,Notes,+0.4539,+0.5279,+0.6317
+07,Frozen BERT + Ridge,No-note,+1.8229,-1.2440,-25.5515
+08,Frozen BERT + Ridge,Notes,+0.6844,-0.4141,-12.5755
+09,Frozen BERT + RF,No-note,+1.0994,-0.4494,-14.4344
+10,Frozen BERT + RF,Notes,+0.7015,-0.6848,-14.9240

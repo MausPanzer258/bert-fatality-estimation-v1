@@ -1,0 +1,12 @@
+# Known versions recorded in the frozen-BERT runs; other versions remain unverified.
+torch==2.6.0
+transformers==4.51.3
+scikit-learn==1.6.1
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+joblib
+jupyter
+ipykernel

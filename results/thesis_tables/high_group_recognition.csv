@@ -1,0 +1,11 @@
+Exp.,Model,Setting,TP,FN,FP,Recall (%),Precision (%)
+01,TF-IDF + Ridge,No-note,142,404,54,26.01,72.45
+02,TF-IDF + Ridge,Notes,467,79,146,85.53,76.18
+03,TF-IDF + RF,No-note,363,183,150,66.48,70.76
+04,TF-IDF + RF,Notes,491,55,113,89.93,81.29
+05,Fine-tuned BERT + MLP,No-note,188,358,81,34.43,69.89
+06,Fine-tuned BERT + MLP,Notes,503,43,242,92.12,67.52
+07,Frozen BERT + Ridge,No-note,172,374,78,31.50,68.80
+08,Frozen BERT + Ridge,Notes,457,89,176,83.70,72.20
+09,Frozen BERT + RF,No-note,354,192,154,64.84,69.69
+10,Frozen BERT + RF,Notes,454,92,105,83.15,81.22

@@ -1,0 +1,7 @@
+Check,Rows,Interpretation
+Missing or empty processed notes,52,No extra note information
+Any decimal digit,291,May be nonfatality-related
+Selected death-related word forms,"5,963",Potential outcome-related language
+Selected form beginning irreversib-,214,Potential indirect outcome cue
+Standalone decimal integer within 30 characters of listed death term,0,Narrow pattern only; not a guarantee
+Selected English number word within 50 characters of death term,209,Potential matches requiring contextual review

@@ -1,0 +1,7 @@
+dataset,fatality_group,count,percentage
+before_downsampling,Safe (0-3),16993,69.38
+before_downsampling,Normal (4-10),4769,19.47
+before_downsampling,Urgent (11+),2729,11.14
+after_downsampling,Safe (0-3),12000,61.54
+after_downsampling,Normal (4-10),4769,24.46
+after_downsampling,Urgent (11+),2729,14.0

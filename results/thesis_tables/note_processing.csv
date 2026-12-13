@@ -1,0 +1,6 @@
+Operation,Purpose,Qualification
+Formatting and punctuation,Reduce inconsistent text and fragments,Multiple versions retained
+Numerical / death-related text,Reduce explicit target disclosure,Some outcome-related words remain
+Source-related fragments,Remove or shorten repetitive loss-reporting tails,Selective wording remains
+Repeated location text,"Reduce long, repetitive descriptions",Original coordinates retained as numeric inputs
+Coding artifacts and quality checks,Repair or remove residual annotations and malformed notes,Missing notes are retained as empty input

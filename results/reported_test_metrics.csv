@@ -1,0 +1,11 @@
+﻿experiment,text_representation,regression_model,setting,test_mae,test_mse,test_rmse,test_accuracy_within_5_percent,urgent_mae,urgent_rmse,urgent_mean_bias_pred_minus_true,urgent_true_positive,urgent_true_count,source_notebook,source_sha256
+1,TF-IDF,Ridge,No-note,6.1217,327.9119,18.1083,79.06,27.580958,45.320408,-26.592529,142,546,TFIDF_Ridge_no_note_baseline (1).ipynb,887cac85d47b0af486cb44132f08c2efe588d9d407569908f23c533e3e25783f
+2,TF-IDF,Ridge,Note-enhanced,3.6779,192.9814,13.8918,86.63,16.48495,34.793108,-13.135203,467,546,TFIDF_Ridge_note_enhanced_baseline (1)(1).ipynb,117a25ccb59fa2b661073b3623f188e4a470053bc7a5c290005b039a90ca434c
+3,TF-IDF,Random Forest,No-note,4.147,191.5711,13.8409,83.46,17.451437,33.898786,-13.997505,363,546,TF-IDF+RANDOMFOREST (1).ipynb,6115d0a97108a4553557e2ff76daf162ef6d6ca0798a3eee3e7a8edf7a5bcb5d
+4,TF-IDF,Random Forest,Note-enhanced,3.1294,184.2513,13.5739,89.83,14.315929,33.944671,-10.815158,491,546,TFIDF_RF_note_enhanced_baseline (1).ipynb,e61f760a8fbea66e81e8d286bdf8eae9dc8417d5fa7c55d4a0fff186c19dc918
+5,Fine-tuned BERT [CLS] + numeric,Neural MLP,No-note,5.993,316.0143,17.7768,78.14,26.647102,44.081829,-22.905111,188,546,BERT(1).ipynb,cfa2bed319dde58f711245c7a6bf6e3f4bae8f428d7f2980515b21c5b9c41a53
+6,Fine-tuned BERT [CLS] + numeric,Neural MLP,Note-enhanced,3.7811,172.8359,13.1467,87.26,16.502504,32.038879,0.631738,503,546,BERT_note_enhanced_same_as_original (2).ipynb,9a5b20c9e0baced6ea7f2e7c19b85a2f9ef3b30103bf5d8be9dcf326adb623b2
+7,Frozen BERT mean pooling,Ridge,No-note,6.2062,336.162,18.3347,79.1429,27.33977,45.274646,-25.551543,172,546,Experiment_07 (1)(1).ipynb,e82b4baa8193eaa29688e691039e7e7d99ff298a9033ff634fdf08d082e30cde
+8,Frozen BERT mean pooling,Ridge,Note-enhanced,4.1467,208.6843,14.4459,84.2286,18.112585,36.053513,-12.575542,457,546,Experiment_08 (1).ipynb,0a29fa844a4457f9358837b6ac05a5e5d197482d13e4c207d268a182d3c4f330
+9,Frozen BERT mean pooling,Random Forest,No-note,4.1918,200.4746,14.1589,83.0857,17.471926,34.621937,-14.434435,354,546,Experiment_09 (1).ipynb,b81666b5f402bd17578a17a2860b69807fd0109a4f1fe6929b121043a4bc5ca8
+10,Frozen BERT mean pooling,Random Forest,Note-enhanced,3.7005,205.0851,14.3208,88.1143,17.002216,35.946564,-14.923993,454,546,Experiment_10 (1).ipynb,3fb731ab7c0ab950e60718ff75c34c346ce9fc8ebe33ac9fe1f787abaff68756

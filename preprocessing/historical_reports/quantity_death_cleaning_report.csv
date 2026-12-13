@@ -1,0 +1,2 @@
+total_rows,rows_changed_by_quantity_death_cleaning,changed_ratio_percent,empty_cleaned_notes,avg_note_words_after_quantity_death_cleaning,remaining_explicit_quantity_death_rows,remaining_any_death_terms_rows,remaining_digits_rows,remaining_injured_rows,remaining_wounded_rows,remaining_destroyed_rows,remaining_damaged_rows,remaining_lost_rows
+24491,128,0.52,0,23.4,0,6630,415,1668,1487,2447,810,611

@@ -1,0 +1,6 @@
+Model,MAE no-note,MAE notes,MAE reduction,Δ RMSE,Δ Acc. (pp)
+TF-IDF + Ridge,6.1217,3.6779,39.92%,-4.2165,+7.57
+TF-IDF + RF,4.1470,3.1294,24.54%,-0.2670,+6.37
+Fine-tuned BERT + MLP,5.9930,3.7811,36.91%,-4.6301,+9.12
+Frozen BERT + Ridge,6.2062,4.1467,33.18%,-3.8888,+5.09
+Frozen BERT + RF,4.1918,3.7005,11.72%,+0.1619,+5.03

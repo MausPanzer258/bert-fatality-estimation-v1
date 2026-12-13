@@ -1,0 +1,82 @@
+[
+  {
+    "experiment": 1,
+    "archived_source_filename": "TFIDF_Ridge_no_note_baseline (1).ipynb",
+    "archived_source_sha256": "887cac85d47b0af486cb44132f08c2efe588d9d407569908f23c533e3e25783f",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp01_tfidf_ridge_no_note.ipynb",
+    "repository_sha256": "751a91aacea0249fc0320a3959bbae2f0cd5c3b2703b46d1cb035d82fef017e5",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 2,
+    "archived_source_filename": "TFIDF_Ridge_note_enhanced_baseline (1)(1).ipynb",
+    "archived_source_sha256": "117a25ccb59fa2b661073b3623f188e4a470053bc7a5c290005b039a90ca434c",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp02_tfidf_ridge_notes.ipynb",
+    "repository_sha256": "f865af362fd5b40bacaffaef8b6dd3b8fce17c63685b37dc92af3bc083280cc0",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 3,
+    "archived_source_filename": "TF-IDF+RANDOMFOREST (1).ipynb",
+    "archived_source_sha256": "6115d0a97108a4553557e2ff76daf162ef6d6ca0798a3eee3e7a8edf7a5bcb5d",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp03_tfidf_rf_no_note.ipynb",
+    "repository_sha256": "58afec39e0de181c7f0bdde0fb65d934d31540673a8494c22f301df753959c8a",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 4,
+    "archived_source_filename": "TFIDF_RF_note_enhanced_baseline (1).ipynb",
+    "archived_source_sha256": "e61f760a8fbea66e81e8d286bdf8eae9dc8417d5fa7c55d4a0fff186c19dc918",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp04_tfidf_rf_notes.ipynb",
+    "repository_sha256": "885e933e4252094931d65b2322912cf5b5c4d58e62c78795d1c6088cb3dfd50d",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 5,
+    "archived_source_filename": "BERT(1).ipynb",
+    "archived_source_sha256": "cfa2bed319dde58f711245c7a6bf6e3f4bae8f428d7f2980515b21c5b9c41a53",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp05_finetuned_bert_no_note.ipynb",
+    "repository_sha256": "a1cf63febe8b0358a69fe5e69df6379fce4b647de4f56b2d071d05e39d1ade50",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 6,
+    "archived_source_filename": "BERT_note_enhanced_same_as_original (2).ipynb",
+    "archived_source_sha256": "9a5b20c9e0baced6ea7f2e7c19b85a2f9ef3b30103bf5d8be9dcf326adb623b2",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp06_finetuned_bert_notes.ipynb",
+    "repository_sha256": "2eb75f9c9e21dc0feb6132ebf994993c373702cfc93685e949f894f6f56caf83",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 7,
+    "archived_source_filename": "Experiment_07 (1)(1).ipynb",
+    "archived_source_sha256": "e82b4baa8193eaa29688e691039e7e7d99ff298a9033ff634fdf08d082e30cde",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp07_frozen_bert_ridge_no_note.ipynb",
+    "repository_sha256": "98c763d4dd40034c29e506571894f7a39d84de453673a89bc28ab3b9a6ccf199",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 8,
+    "archived_source_filename": "Experiment_08 (1).ipynb",
+    "archived_source_sha256": "0a29fa844a4457f9358837b6ac05a5e5d197482d13e4c207d268a182d3c4f330",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp08_frozen_bert_ridge_notes.ipynb",
+    "repository_sha256": "bdc56b0cedbd3d6e1adb5fb7431a63d68510a5878b7f3c461477df7bc35b8d88",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 9,
+    "archived_source_filename": "Experiment_09 (1).ipynb",
+    "archived_source_sha256": "b81666b5f402bd17578a17a2860b69807fd0109a4f1fe6929b121043a4bc5ca8",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp09_frozen_bert_rf_no_note.ipynb",
+    "repository_sha256": "43a1a2988f1e606836543faea2ad1546f397c70c8406dfba3b3a6e5e4718861b",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  },
+  {
+    "experiment": 10,
+    "archived_source_filename": "Experiment_10 (1).ipynb",
+    "archived_source_sha256": "3fb731ab7c0ab950e60718ff75c34c346ce9fc8ebe33ac9fe1f787abaff68756",
+    "repository_notebook": "Thesis_V1_Paired_Models/Exp10_frozen_bert_rf_notes.ipynb",
+    "repository_sha256": "202d04e6589a1d47f92f7779c5c910230db74fd5477a33056ede31505758e11f",
+    "retained_output_policy": "Aggregate metrics, diagnostics and original result plots; source-record previews and local paths excluded."
+  }
+]

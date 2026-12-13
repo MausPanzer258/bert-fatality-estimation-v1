@@ -1,0 +1,8 @@
+Field(s),Role,No-note,Notes
+"event_type, sub_event_type",Categorical text,Yes,Yes
+"actor1, actor2",Categorical text,Yes,Yes
+notes_cleaned_final,Processed text,No,Yes
+"latitude, longitude",Numerical,Yes,Yes
+"year, month, day",Numerical,Yes,Yes
+fatalities,Supervised target,Target,Target
+fatality_group,Stratification / evaluation only,Excluded,Excluded

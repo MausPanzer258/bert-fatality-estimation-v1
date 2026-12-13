@@ -1,0 +1,9 @@
+Metric,Model (all note-enhanced),Observed value
+Overall MAE ↓,TF-IDF + RF,3.1294
+Overall RMSE ↓,Fine-tuned BERT + MLP,13.1467
+Tolerance accuracy ↑,TF-IDF + RF,89.83%
+High-group MAE ↓,TF-IDF + RF,14.3159
+High-group RMSE ↓,Fine-tuned BERT + MLP,32.0389
+High-group |bias| ↓,Fine-tuned BERT + MLP,+0.6317 (signed)
+High-group recall ↑,Fine-tuned BERT + MLP,92.12%
+High-group precision ↑,TF-IDF + RF,81.29%

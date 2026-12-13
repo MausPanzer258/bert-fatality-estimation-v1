@@ -1,0 +1,4 @@
+Question,Contrast,Primary evidence
+RQ1: Note contribution,No-note vs note-enhanced within each of five pipelines,"MAE, RMSE, tolerance accuracy and severity measures"
+RQ2: Text representation,TF-IDF vs frozen BERT under the same regressor and input setting,Matched Ridge and Random Forest comparisons
+RQ3: Model-specific strengths,Fine-tuned BERT hybrid vs lexical and frozen alternatives,"Overall and group-wise errors, bias, recall and precision"

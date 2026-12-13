@@ -1,0 +1,3 @@
+# Verified original exports
+
+The [downloadable evidence archive](../original_aggregate_exports_and_logs.zip) preserves ten experiment folders containing the original overall and group metrics, run manifests (local cache path redacted where applicable), and independently reconstructed confusion matrices, along with ten original notebook logs. The three recomputed tables consolidate all ten runs. See [verification report](../../docs/result_verification.md) and [verification checks](../../docs/result_verification.csv). ACLED (https://acleddata.com/) is the source of the underlying event data. Individual predictions and the event-level datasets are not included.

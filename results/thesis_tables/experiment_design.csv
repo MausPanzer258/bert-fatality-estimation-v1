@@ -1,0 +1,6 @@
+Representation,Regressor,No-note,Note-enhanced
+TF-IDF,Ridge,01,02
+TF-IDF,Random Forest,03,04
+Fine-tuned BERT [CLS],MLP,05,06
+Frozen BERT mean pooling,Ridge,07,08
+Frozen BERT mean pooling,Random Forest,09,10

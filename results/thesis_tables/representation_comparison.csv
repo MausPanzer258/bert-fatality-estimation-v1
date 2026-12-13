@@ -1,0 +1,5 @@
+Regressor / setting,TF-IDF MAE,Frozen MAE,TF-IDF RMSE,Frozen RMSE
+Ridge / No-note,6.1217,6.2062,18.1083,18.3347
+Ridge / Notes,3.6779,4.1467,13.8918,14.4459
+RF / No-note,4.1470,4.1918,13.8409,14.1589
+RF / Notes,3.1294,3.7005,13.5739,14.3208
